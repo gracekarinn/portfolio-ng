@@ -168,6 +168,9 @@ body {
 .hero-canvas > :not(.hero-mountain-backdrop) { position: relative; z-index: 1; }
 .hero-intro-grid { position: relative; display: grid; min-height: 390px; align-items: center; gap: 2.5rem; padding: 3.25rem 1.4rem 2.4rem; }
 .hero-mobile-terminal { margin-bottom: -1rem; }
+.hero-mobile-nav-hint { order: -1; margin-top: -1rem; margin-bottom: -1.1rem; font-family: var(--font-geist-mono); font-size: clamp(.82rem, 3.8vw, 1rem); font-style: italic; line-height: 1.5; letter-spacing: .025em; color: var(--muted-foreground); }
+.hero-mobile-nav-hint > span:first-child { color: var(--muted-foreground); }
+.hero-mobile-nav-pill { display: inline-block; border-radius: 999px; padding: .05em .55em; background: color-mix(in srgb, var(--playful-blue) 14%, var(--background)); color: var(--playful-blue); }
 .hero-copy { animation: hero-copy-reveal 620ms cubic-bezier(.2, .8, .2, 1) both; }
 .hero-title-row { display: flex; align-items: center; gap: .7rem; }
 .hero-title-row h1 { min-width: 0; }

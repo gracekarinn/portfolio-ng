@@ -29,6 +29,11 @@ export function HeroSection() {
           <p className="hero-mobile-terminal terminal-label font-mono text-xs tracking-[0.08em] text-muted-foreground sm:hidden">
             <span className="text-accent">grace@portfolio:~$</span> cat intro.txt<span className="terminal-cursor" aria-hidden="true">_</span>
           </p>
+          <p className="hero-mobile-nav-hint sm:hidden">
+            <span aria-hidden="true">// </span>
+            <span className="hero-mobile-nav-pill">click the arrows</span>
+            <span> to explore my portfolio.</span>
+          </p>
           <div className="hero-copy relative z-10 max-w-3xl">
             <p className="terminal-label mb-8 hidden font-mono text-xs tracking-[0.08em] text-muted-foreground sm:block sm:text-sm">
               <span className="text-accent">grace@portfolio:~$</span> cat intro.txt<span className="terminal-cursor" aria-hidden="true">_</span>

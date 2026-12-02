@@ -216,6 +216,20 @@ body {
 .tarot-session-command > span, .tarot-session-prompt > span { color: var(--accent); }
 .tarot-session-output { display: grid; gap: .15rem; margin-top: .45rem; }
 .tarot-session-output span { color: var(--tarot); }
+.hero-explore { position: relative; z-index: 20; width: fit-content; margin-top: 1.5rem; font-family: var(--font-geist-mono); }
+.hero-explore-dropdown { position: relative; }
+.hero-explore-trigger { display: flex; min-height: 2.75rem; list-style: none; align-items: center; gap: .7rem; border: 1px solid var(--accent); padding: .65rem 1rem; background: var(--accent); color: var(--accent-foreground); cursor: pointer; font-size: .88rem; transition: background-color 180ms ease, color 180ms ease; }
+.hero-explore-trigger::-webkit-details-marker { display: none; }
+.hero-explore-trigger::marker { content: ""; }
+.hero-explore-trigger:hover { background: transparent; color: var(--accent); }
+.hero-explore-trigger-arrow { margin-left: .15rem; transition: transform 180ms ease; }
+.hero-explore-dropdown[open] .hero-explore-trigger-arrow { transform: rotate(90deg); }
+.hero-explore-menu { position: absolute; top: calc(2.75rem + .65rem); left: 0; z-index: 30; width: min(19rem, calc(100vw - 3rem)); overflow: hidden; border: 1px solid var(--border); border-radius: .65rem; padding: .35rem; background: color-mix(in srgb, var(--card) 96%, transparent); box-shadow: 0 12px 32px color-mix(in srgb, var(--foreground) 13%, transparent); backdrop-filter: blur(16px); }
+.hero-explore-link { display: flex; min-height: 3.55rem; align-items: center; gap: .75rem; border-radius: .4rem; padding: .55rem .65rem; color: var(--foreground); transition: background-color 160ms ease; }
+.hero-explore-link:hover { background: color-mix(in srgb, var(--secondary) 76%, transparent); }
+.hero-explore-link-icon { flex: 0 0 auto; color: var(--accent); }
+.hero-explore-link-copy { display: grid; gap: .1rem; font-family: var(--font-sans); font-size: .9rem; font-weight: 600; line-height: 1.25; }
+.hero-explore-link-copy small { font-size: .77rem; font-weight: 400; color: var(--muted-foreground); }
 .daily-tarot-reading { max-width: 42rem; margin-top: 1.25rem; border-top: 1px solid var(--border); padding-top: 1rem; font-family: var(--font-geist-mono); font-size: clamp(.8rem, 1.9vw, .94rem); line-height: 1.7; color: var(--muted-foreground); }
 .daily-tarot-command { color: var(--foreground); }
 .daily-tarot-command span, .daily-tarot-output span { color: var(--playful-green); }

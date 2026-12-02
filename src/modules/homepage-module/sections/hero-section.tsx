@@ -1,6 +1,24 @@
-import { Cat } from "lucide-react";
+import {
+  ArrowRight,
+  Award,
+  BookOpen,
+  Briefcase,
+  Cat,
+  FolderGit2,
+  LayoutGrid,
+  Mail,
+} from "lucide-react";
+import Link from "next/link";
 import { TarotCard } from "../components/tarot-card";
 import { TarotSessionLog } from "../components/tarot-session-log";
+
+const portfolioDestinations = [
+  { href: "/projects", label: "Projects", description: "Things I’ve built", Icon: FolderGit2 },
+  { href: "/experience", label: "Experience", description: "My work & internship journey", Icon: Briefcase },
+  { href: "/achievements", label: "Honors & Awards", description: "Recognitions and achievements", Icon: Award },
+  { href: "/blogs", label: "Blogs", description: "My thoughts and learnings", Icon: BookOpen },
+  { href: "/contact", label: "Contact", description: "Let’s get in touch", Icon: Mail },
+];
 
 export function HeroSection() {
   return (
@@ -23,8 +41,28 @@ export function HeroSection() {
               <span>software engineer / data enthusiast / builder</span>
             </div>
             <p className="mt-6 max-w-xl text-sm leading-[1.8] text-muted-foreground sm:text-base">
-              Just a girl trying to make a living in this economy. Scroll through my work, see my projects, and consider hiring me. The economy isn&apos;t getting any better.
+              Just a girl trying to make a living in this economy. Take a look at my projects, and consider hiring me. The economy isn&apos;t getting any better.
             </p>
+            <div className="hero-explore">
+              <details className="hero-explore-dropdown">
+                <summary className="focus-ring hero-explore-trigger">
+                  <LayoutGrid size={16} aria-hidden="true" />
+                  <span>Explore My Portfolio</span>
+                  <ArrowRight className="hero-explore-trigger-arrow" size={16} aria-hidden="true" />
+                </summary>
+                <nav className="hero-explore-menu" aria-label="Explore portfolio">
+                  {portfolioDestinations.map(({ href, label, description, Icon }) => (
+                    <Link key={href} href={href} className="focus-ring hero-explore-link">
+                      <Icon className="hero-explore-link-icon" size={17} strokeWidth={1.7} aria-hidden="true" />
+                      <span className="hero-explore-link-copy">
+                        <span>{label}</span>
+                        <small>{description}</small>
+                      </span>
+                    </Link>
+                  ))}
+                </nav>
+              </details>
+            </div>
             <TarotSessionLog />
           </div>
           <div className="hero-tarot-scene relative z-10 mx-auto self-center lg:mr-0" aria-label="Portrait of Grace Karina">
